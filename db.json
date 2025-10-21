@@ -1,0 +1,67 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Skyview Apartment",
+      "type": "Apartment",
+      "location": "Hyderabad",
+      "price": "50000",
+      "description": "Beautiful 2BHK apartment with terrace view and modern amenities.",
+      "image": "https://via.placeholder.com/300x200?text=Skyview+Apartment"
+    },
+    {
+      "id": 2,
+      "name": "Green Villa",
+      "type": "Villa",
+      "location": "Bangalore",
+      "price": "120000",
+      "description": "Luxury villa with private garden and swimming pool.",
+      "image": "https://via.placeholder.com/300x200?text=Green+Villa"
+    },
+    {
+      "id": 3,
+      "name": "Oceanfront Condo",
+      "type": "Condo",
+      "location": "Goa",
+      "price": "85000",
+      "description": "Stunning sea view condo with balcony and gym access.",
+      "image": "https://via.placeholder.com/300x200?text=Oceanfront+Condo"
+    },
+    {
+      "id": 4,
+      "name": "Downtown Loft",
+      "type": "Loft",
+      "location": "Mumbai",
+      "price": "95000",
+      "description": "Modern loft apartment in the heart of the city.",
+      "image": "https://via.placeholder.com/300x200?text=Downtown+Loft"
+    },
+    {
+      "id": 5,
+      "name": "Country House",
+      "type": "House",
+      "location": "Pune",
+      "price": "70000",
+      "description": "Peaceful house surrounded by greenery and farmland.",
+      "image": "https://via.placeholder.com/300x200?text=Country+House"
+    },
+    {
+      "id": 6,
+      "name": "Skyline Penthouse",
+      "type": "Penthouse",
+      "location": "Delhi",
+      "price": "250000",
+      "description": "Top-floor penthouse with panoramic city views and luxury interiors.",
+      "image": "https://via.placeholder.com/300x200?text=Skyline+Penthouse"
+    },
+    {
+      "id": "8996",
+      "name": "Super Villa",
+      "type": "Villa",
+      "location": "Jamshedpur",
+      "price": "20000",
+      "description": "Amazing House",
+      "image": "https://via.placeholder.com/150"
+    }
+  ]
+}
